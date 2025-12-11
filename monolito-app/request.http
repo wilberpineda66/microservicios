@@ -1,0 +1,13 @@
+### Crear un nuevo usuario
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "id": 3,
+    "nombre": "Carlos"
+}
+### Crear un nuevo producto
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{ "id": 3, "nombre": "Producto C", "precio": 300 }
